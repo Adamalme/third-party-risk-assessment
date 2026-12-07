@@ -2,8 +2,7 @@
 
 > **This is a learning and portfolio project. Lumenfield Analytics, Example Assurance LLP, the SOC 2 report, the questionnaire answers and every finding are fictional. Nothing here describes a real company.**
 
-I act as the security assessor for **Nimbus SaaS Co.**, the same fictional company used in my [GRC risk register](../README.md). Nimbus wants to onboard a SaaS product-analytics vendor. I tier the vendor, review its security questionnaire and SOC 2 Type II report, rate the findings, and recommend whether to approve it.
-
+I act as the security assessor for **Nimbus SaaS Co.**, the same fictional company used in my [GRC risk register](https://github.com/Adamalme/grc-risk-register). Nimbus wants to onboard a SaaS product-analytics vendor. I tier the vendor, review its security questionnaire and SOC 2 Type II report, rate the findings, and recommend whether to approve it.
 ## Summary
 
 | Item | Detail |
