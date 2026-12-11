@@ -1,3 +1,7 @@
+<img width="1568" height="523" alt="image" src="https://github.com/user-attachments/assets/45c26781-ca1f-4578-9f16-65bb6f7ac75c" />
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
 # Third-Party Risk Assessment: Lumenfield Analytics (fictional vendor)
 
 > **This is a learning and portfolio project. Lumenfield Analytics, Example Assurance LLP, the SOC 2 report, the questionnaire answers and every finding are fictional. Nothing here describes a real company.**
